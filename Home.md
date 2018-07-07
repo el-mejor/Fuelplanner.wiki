@@ -1,3 +1,3 @@
 Welcome to the Fuelplanner wiki!
 
-Have a look to the [Tutorial](Tutorial)
+Have a look on the [Tutorial](Tutorial)
