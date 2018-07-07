@@ -18,4 +18,10 @@ If you are using the monolithic html file from the root folder (a320fuelcalc.htm
 The first box in the tool shows you which set of parameters you are using.
 If you want to expand the "ACFT PERF & DATA" page to check it deeper or adapt some of the values.
 
-5. 
+5. Import your route
+You don't have to import any route. You can enter all the necessary data manually. But by importing a route the tool is providing you with some more information such as METAR data and a map with your planned and flown route.
+
+If you won't import a route skip this point.
+
+Click "Open file" on the "RTE FILE IMPORT" page to choose the route to import. As mentioned above this should be the route file you already entered in FGFS. After importing you can check if you choosed the right one and you can see the distance. The distance is also directly written to the "FLT/FUEL PLANNING" page.
+
