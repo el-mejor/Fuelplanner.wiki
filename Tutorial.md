@@ -42,6 +42,10 @@ On the "FLT / FUEL PLANNING" page you have to enter some information for the fue
 
 On the "FUEL CALC" page you can check your fuel planning and compartments. If you agree with them proceed to the "REFUELING" page. Click on "SEND TO FGFS" to transfer the fuel weights to FGFS.
 
+![](https://github.com/el-mejor/Fuelplanner/blob/master/img/wiki_2.png)
+
 **10. You're done!**
 
 Now the fuel planning part is done. Keep the tool opened to see your current position in the map. I added this feature for longer flights, then i can check on my mobile where I am and can return to the computer on the right time. You can also find a proper waypoint to begin your descent - click on it on any map, diagram or table to highlight it.
+
+![](https://github.com/el-mejor/Fuelplanner/blob/master/img/wiki_3.png)
