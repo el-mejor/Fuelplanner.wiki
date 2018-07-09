@@ -1,8 +1,4 @@
-Screenshots will follow!
-
-This tool was made to be used with flight gear flight simulator. However the calculation parts also can be used for any other simulator as well. Currently only the IDG-A32X Airbus A320 is supported. You can gain this wonderful simulator from https://github.com/it0uchpods/IDG-A32X. If you want to use another aircraft you have to write your own initxxxx.js and include it to the main html. Maybe there will be another tutorial for that in the future. 
-
-For today let's start with the A320 mentioned above. we want to fly from Naples / Itali (LIRN) to Calvi / France (LFKC). This is a short trip from Italy to the island of Corsica of about 300nm.
+In this short tutorial we want to fly from Naples / Itali (LIRN) to Calvi / France (LFKC). This is a short trip from Italy to the island of Corsica of about 300nm.
 
 **1. Make sure you run FGFS with the webserver enabled**
 
