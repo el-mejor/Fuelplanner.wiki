@@ -1,5 +1,7 @@
 Welcome to the Fuelplanner wiki!
 
+This tool was made to be used with flight gear flight simulator. However the fuel calculation also can be used for any other simulator too. Currently only the IDG-A32X Airbus A320 is supported. You can gain this awsome aircraft from https://github.com/it0uchpods/IDG-A32X. If you want to use another aircraft you have to write/adapt your own initxxxx.js and include it to the main html. Maybe there will be another tutorial to do so in the future. 
+
 Have a look on the [Tutorial](Tutorial)
 
 How to make a [single integrated html file](Make-a-single-html-file)
