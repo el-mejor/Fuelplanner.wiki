@@ -11,7 +11,7 @@ Enter a flight plan in FGFS that will bring you from LIRN to LFKC. If you're don
 
 **3. Start the fuel planner tool**
 
-If you are using the monolithic html file from the root folder (a320fuelcalc.html) just copy it somewhere local onto your computer or somewhere where you can reach it. If you want to use it with your mobile you should place it on a (local) webserver. If you won't use the monolithic variant you have to copy all the files from the src folder. In that case start the fuelcalc_src.html. By default it is using the default values from initdefault.js. You should adapt the fuelcalc_src.html if you want to use another set of values.
+If you are using the monolithic html file from the root folder (a320fuelcalc.html) just copy it somewhere local onto your computer or somewhere where you can reach it. If you want to use it with your mobile you should place it on a (local) webserver. If you won't use the monolithic variant you have to copy all the files from the src folder. In that case start the fuelcalc_src.html. By default it is using the default values from inita320.js. You should adapt the fuelcalc_src.html if you want to use another set of values - and of course you should have a init containing them.
 
 **4. Check if you are using the correct values**
 
