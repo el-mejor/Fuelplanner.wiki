@@ -12,4 +12,4 @@ How to make a [single integrated html file](Make-a-single-html-file)
 
 For basic information have a look to the readme file. 
 
-![](https://github.com/el-mejor/Fuelplanner/blob/master/img/mobile_1.PNG)
+![](https://github.com/el-mejor/Fuelplanner/blob/master/img/mobile_3.PNG)
